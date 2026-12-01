@@ -1126,4 +1126,6 @@ beiden dekorativen Bindestrichlinien ist frei. Überschrift, Spielernamen
 und Reihenfolge zählen weiterhin. Die Testvariante mit 20 Bindestrichen
 scheiterte vorher am letzten Kriterium und erfüllt jetzt alle fünf. Eine
 falsch ausgegebene Reihenfolge bleibt offen. Alle 128 versionierten Tests
-bestanden. Version 1.18.1 zur Veröffentlichung vorbereitet.
+bestanden. Version 1.18.1 als 2c075d3 veröffentlicht (Actions 46601692252).
+Im Browser alle fünf Kriterien, 35 Punkte und gespeicherten Kapitelabschluss
+auch nach Neuladen bestätigt.

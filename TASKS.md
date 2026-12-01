@@ -5,8 +5,9 @@
 **L15-01 – DONE – Codex:** Dekorative Trennlinien in der
 Ausgabeprüfung unabhängig von ihrer Länge bewerten. Dateien:
 learning-path.js, index.html, tests/python-content.test.cjs und Arbeitslog.
-Vorher reproduziert. 128 versionierte Tests bestanden. Veröffentlichung
-und Onlineabnahme von 1.18.1 folgen.
+Vorher reproduziert. 128 versionierte Tests bestanden. Version 1.18.1 als
+2c075d3 veröffentlicht (Actions 46601692252). Im Browser 5/5 Kriterien,
+35 Punkte und Kapitelabschluss nach Neuladen bestätigt.
 
 ## Notizbuch drucken am 21. November 2026
 
