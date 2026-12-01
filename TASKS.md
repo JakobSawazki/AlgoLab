@@ -1,5 +1,13 @@
 # Gemeinsamer Arbeitsstand – Jakob, Codex und Claude
 
+## Ausgabekorrektur in L1.5 am 1. Dezember 2026
+
+**L15-01 – DONE – Codex:** Dekorative Trennlinien in der
+Ausgabeprüfung unabhängig von ihrer Länge bewerten. Dateien:
+learning-path.js, index.html, tests/python-content.test.cjs und Arbeitslog.
+Vorher reproduziert. 128 versionierte Tests bestanden. Veröffentlichung
+und Onlineabnahme von 1.18.1 folgen.
+
 ## Notizbuch drucken am 21. November 2026
 
 **NOTE-01 – DONE – Codex:** Ausgewählte Notizbuchseite mit Text

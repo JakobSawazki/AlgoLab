@@ -110,6 +110,18 @@ test("Swap task accepts the helper-variable swap and rejects losing or tuple swa
   const offByOne = body(swapTask, "    zwischenspeicher = spieler[position_b]\n    spieler[position_b] = spieler[position_a]\n    spieler[position_a] = zwischenspeicher");
   assert.equal(check(offByOne, swapTask).every(Boolean), false);
 });
+test("Swap task accepts shorter divider lines but still checks the displayed lineup", () => {
+  const code = body(swapTask, [
+    "    index_a = position_a - 1",
+    "    index_b = position_b - 1",
+    "    zwischenspeicher = spieler[index_a]",
+    "    spieler[index_a] = spieler[index_b]",
+    "    spieler[index_b] = zwischenspeicher"
+  ].join("\n")).replaceAll("-".repeat(22), "-".repeat(20));
+  assert.deepEqual(check(code, swapTask), [true, true, true, true, true]);
+  const wrongOutput = code.replace("print(spieler[i])", "print(spieler[-1 - i])");
+  assert.deepEqual(check(wrongOutput, swapTask), [true, true, true, true, false]);
+});
 test("Reverse task needs pairwise swaps for odd, even, single and empty lists", () => {
   const good = body(reverseTask, "    for i in range(len(liste) // 2):\n        zwischenspeicher = liste[i]\n        liste[i] = liste[len(liste) - 1 - i]\n        liste[len(liste) - 1 - i] = zwischenspeicher");
   assert.equal(check(good, reverseTask).every(Boolean), true);

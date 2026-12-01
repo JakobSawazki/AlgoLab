@@ -1118,3 +1118,12 @@ visuell kontrolliert. Druckansicht und Browserstand nach Ausgabe geprüft.
 127 versionierte Tests, Syntax, Diff und historischer JSON-Rundlauf
 bestanden. Version 1.18.0 als b9a98d3 veröffentlicht. Actions 45029023023
 erfolgreich. Derselbe Druck- und JSON-Rundlauf auf der Live-Seite bestanden.
+
+## 1. Dezember 2026 – Ausgabeprüfung in L1.5
+
+L15-01 korrigiert die Prüfung der neuen Startaufstellung. Die Länge der
+beiden dekorativen Bindestrichlinien ist frei. Überschrift, Spielernamen
+und Reihenfolge zählen weiterhin. Die Testvariante mit 20 Bindestrichen
+scheiterte vorher am letzten Kriterium und erfüllt jetzt alle fünf. Eine
+falsch ausgegebene Reihenfolge bleibt offen. Alle 128 versionierten Tests
+bestanden. Version 1.18.1 zur Veröffentlichung vorbereitet.

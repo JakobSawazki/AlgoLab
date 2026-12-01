@@ -279,7 +279,7 @@
       { expression: "__algolab_mutates__('tausche_positionen', ['Armin', 'Batu', 'Kai', 'Sven', 'Paul', 'Milan'], (1, 6), ['Milan', 'Batu', 'Kai', 'Sven', 'Paul', 'Armin']) and __algolab_mutates__('tausche_positionen', ['Ada', 'Bo'], (2, 1), ['Bo', 'Ada'])", message: "Erste und letzte Position sowie andere Mannschaften werden korrekt getauscht." },
       { expression: "__algolab_mutates__('tausche_positionen', ['Ada', 'Bo', 'Cem'], (3, 3), ['Ada', 'Bo', 'Cem'])", message: "Der Tausch einer Position mit sich selbst lässt das Array unverändert." },
       { expression: "__algolab_helper_swap__('tausche_positionen')", message: "Du sicherst einen Arraywert in einer Hilfsvariablen, bevor du sein Feld überschreibst." },
-      { expression: "__algolab_output__.splitlines() == ['----------------------', 'Neue Startaufstellung', '----------------------', 'Armin', 'Sven', 'Kai', 'Batu', 'Paul', 'Milan']", message: "Die Ausgabe zeigt die neue Startaufstellung." }
+      { expression: "['-' if line and not line.strip('-') else line for line in __algolab_output__.splitlines()] == ['-', 'Neue Startaufstellung', '-', 'Armin', 'Sven', 'Kai', 'Batu', 'Paul', 'Milan']", message: "Die Ausgabe zeigt die neue Startaufstellung." }
     ] },
     { id: "umdrehcode", type: "code", points: 20, correct: true, options: [], title: "Transfer: Die Reihenfolge umdrehen", prompt: "Schreibe umdrehen(liste). Die Funktion kehrt die Reihenfolge direkt in der übergebenen Liste um, indem sie wiederholt das erste mit dem letzten, das zweite mit dem vorletzten Element usw. tauscht. Nutze eine Schleife und Tauschvorgänge – keine fertigen Hilfen wie reverse, reversed oder Slicing mit [::-1]. Wir testen gerade und ungerade Längen, ein einzelnes Element und eine leere Liste.", starter: "def umdrehen(liste):\n    # Tausche Paare von außen nach innen, bis die Mitte erreicht ist.\n    pass\n\nzahlen = [3, 8, 1, 9, 4]\numdrehen(zahlen)\nprint(zahlen)\n", hint: "Bei Länge n tauschst du Index i mit Index n - 1 - i. Es reichen n // 2 Durchläufe: for i in range(len(liste) // 2). Läufst du bis zum Ende, wird alles zurückgetauscht.", checks: [
       { expression: "__algolab_mutates__('umdrehen', [3, 8, 1, 9, 4], (), [4, 9, 1, 8, 3])", message: "Eine Liste ungerader Länge wird umgedreht; die Mitte bleibt stehen." },
@@ -1131,7 +1131,7 @@
   };
   // Gliederung der Dokumente: Überschrift 1 „Lernfortschritt n – …“, darunter Überschrift 2 „Aufgabe x“.
   const resultSections = unit => unit.sourceRefs.map(ref => `Lernfortschritt ${ref.match(/^L(\d+)_/)[1]} → Aufgabe ${ref.replace(/^L\d+_/, "")}`);
-  const data = { version: "1.18.0", modules, units: modules.flatMap(m => m.units), results, resultDocuments, resultSections, selfcheck, selfcheckLevels, glossary };
+  const data = { version: "1.18.1", modules, units: modules.flatMap(m => m.units), results, resultDocuments, resultSections, selfcheck, selfcheckLevels, glossary };
   if (typeof module !== "undefined" && module.exports) { data.practice = require("./practice.js"); data.exam = require("./exam.js"); module.exports = data; }
   else root.ALGOLAB_CONTENT = data;
 })(typeof window !== "undefined" ? window : globalThis);
